@@ -8,7 +8,7 @@ window.THULLA_LINKS = {
 
   // Community
   reddit:    "https://www.reddit.com/r/ThullaMultiplayer/",   // <- put your subreddit link here, e.g. https://www.reddit.com/r/yourname
-  discord:   "https://discord.gg/Uf2tZAFqm",
+  discord:   "https://discord.gg/6BHzeQzYS",
 
 // Web player page (the homepage "Play Instantly" button and the invite page both use it)
   webPlayer: "./",   // relative, so it works on thulla.live and on hbstudios08.github.io/thullalive/
