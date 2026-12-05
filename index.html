@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Thulla Online | Play the classic card game with friends</title>
+  <title>Thulla Multiplayer Voice Chat | Play the classic Bhabhi card game with friends</title>
   <meta name="description" content="Play Thulla online with friends. Free multiplayer card game with voice chat. Play instantly in your browser or download the app.">
   <meta name="theme-color" content="#14061f">
   <link rel="canonical" href="https://thulla.live/">
@@ -422,9 +422,9 @@
     }
     $("start-btn").addEventListener("click", function () { startGame(true); });
 
-    // Arriving from an invite page ("Join in browser"): the player already tapped once,
+    // Arriving from an invite page ("Join in browser") or from the old site's Play Instantly: the player already tapped once,
     // so start loading right away instead of asking for a second tap.
-    var autoplay = new URLSearchParams(location.search).get("autoplay") === "1" && !!code;
+    var autoplay = new URLSearchParams(location.search).get("autoplay") === "1";
     if (autoplay) {
       startGame(false);
       // full screen needs a tap, so on touch devices use the first tap inside the game
